@@ -1,38 +1,203 @@
-.App {
+* {
+  background-color: rgb(52, 53, 54);
+}
+.Movie-List {
+  display: flex;
+  gap: 10px;
+  margin: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.heading {
   text-align: center;
+  margin: 5px;
+  color: rgb(127, 255, 202);
+}
+.header span {
+  background-color: rgb(124, 117, 109);
+  font-size: 20px;
+  color: rgb(9, 11, 12);
+  font-weight: bolder;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.headeritems {
+  display: flex;
+  justify-content: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.Movie-card {
+  width: 162px;
+  height: 350px;
+  border: 2px solid rgb(152, 179, 2);
+  padding: 5px;
+  border-radius: 15px;
+  background-color: beige;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.movietitle {
+  color: rgb(22, 2, 2);
+  text-decoration: solid;
+  background-color: beige;
+  display: flex;
+  justify-content: center;
+}
+
+.Movie-card img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.header {
+  width: 500px;
+  display: flex;
+  background-color: rgb(124, 117, 109);
+  height: 60px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  border-radius: 100px;
+}
+.moviedetail {
+  display: contents;
+  width: 100vw;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+}
+.moviedetail h1 {
+  height: 10px;
+  color: rgb(195, 167, 25);
+  display: contents;
+}
+.moviedetail h2 {
+  height: 5px;
+  color: rgb(157, 167, 200);
+}
+.moviedetail h4 {
+  color: rgb(150, 210, 0);
+  height: 2px;
+  text-align: center;
+}
+.moviedetail img {
+  margin-top: 20px;
+  border-radius: 20px;
+}
+.moviedetail p {
+  color: rgb(211, 211, 211);
+  text-align: center;
 }
 
-.App-link {
-  color: #61dafb;
+.page-wrapper {
+  width: 100vw;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.pagebutton {
+  width: 30px;
+  height: 30px;
+  background-color: beige;
+  border-radius: 50%;
+}
+.prev {
+  width: 50px;
+}
+.next {
+  width: 50px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.pagebutton.active {
+  background-color: rgb(212, 116, 5);
+  color: black;
+}
+.watchList {
+  border-radius: 20px;
+  color: aliceblue;
+  width: 150px;
+}
+.totalwatchlistcount {
+  color: aliceblue;
+  font-weight: bold;
+}
+
+.add-movie h1 {
+  height: 20px;
+  color: rgb(78, 245, 12);
+}
+
+.add-movie div {
+  padding: 5px;
+}
+.add-movie div input {
+  background-color: beige;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 5px;
+}
+
+.add-movie button {
+  background-color: beige;
+  color: black;
+  border-radius: 10px;
+  width: 70px;
+  height: 25px;
+}
+
+.watchList-wrapper {
+  display: flex;
+}
+
+.watchList-Left {
+  display: flex;
+  justify-content: flex-end;
+  flex-basis: 30%;
+}
+
+.watchList-Right {
+  color: aliceblue;
+  flex-grow: 1;
+}
+
+.watchList-Right table {
+  border-collapse: collapse;
+}
+
+.watchList-Right table th,
+.watchList-Right table td {
+  border: 2px solid wheat;
+  padding: 5px;
+}
+
+.genre-wrapper {
+  display: flex;
+  width: 200px;
+  flex-direction: column;
+  padding: 15px;
+}
+
+.genre-wrapper .genre {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  background-color: aquamarine;
+  padding: 5px 15px;
+  margin: 1px;
+  cursor: pointer;
+}
+
+.genre-wrapper .genre.selected {
+  background-color: blue;
+  color: aliceblue;
+}
+
+.deletemoviewatchList{
+  background-color: aliceblue;
+  border-radius: 10px;
+  box-shadow: yellow;
 }
